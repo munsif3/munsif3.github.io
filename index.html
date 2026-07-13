@@ -4,7 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Munsif Musthafa | Engineering Manager, Search</title>
-<meta name="description" content="Munsif Musthafa, Engineering Manager leading the teams behind search at a billion-dollar e-commerce platform. Colombo, Sri Lanka.">
+<meta name="description" content="Munsif Musthafa leads the core engineering team behind search at a billion-dollar e-commerce platform. Colombo, Sri Lanka.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b1120'/%3E%3Ctext x='50' y='70' font-family='Arial,sans-serif' font-size='58' font-weight='700' fill='%235eead4' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Munsif Musthafa | Engineering Manager, Search">
+<meta property="og:description" content="Leading the core engineering team behind search at a billion-dollar e-commerce platform.">
+<meta property="og:url" content="https://munsif3.github.io">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -92,8 +98,20 @@
   .prose p { margin-bottom: 16px; }
   .prose p:last-child { margin-bottom: 0; }
   .prose strong, .prose .b { color: var(--text-bright); font-weight: 500; }
-  .prose a { color: var(--text-bright); font-weight: 500; position: relative; }
-  .prose a:hover { color: var(--accent); }
+  .prose a {
+    color: var(--text-bright); font-weight: 500;
+    text-decoration: underline; text-underline-offset: 4px;
+    text-decoration-color: rgba(148, 163, 184, 0.35);
+    transition: color 0.2s ease, text-decoration-color 0.2s ease;
+  }
+  .prose a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+  a:focus-visible {
+    outline: 2px dashed var(--accent); outline-offset: 3px; border-radius: 3px;
+  }
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 5px; }
+  ::-webkit-scrollbar-thumb:hover { background: #334155; }
 
   .now {
     margin-top: 24px; padding: 18px 20px;
@@ -203,7 +221,7 @@
     <div>
       <h1><a href="#top">Munsif Musthafa</a></h1>
       <div class="role">Engineering Manager · Search</div>
-      <p class="tagline">I build and lead the engineering teams behind search at a <span class="hl">billion-dollar</span> e-commerce platform.</p>
+      <p class="tagline">I lead the core engineering team behind search at a <span class="hl">billion-dollar</span> e-commerce platform.</p>
       <nav aria-label="In-page navigation">
         <a href="#about" class="active"><span class="line"></span>About</a>
         <a href="#leadership"><span class="line"></span>How I Lead</a>
@@ -234,8 +252,8 @@
     <section id="about" class="fade">
       <div class="sec-head">About</div>
       <div class="prose">
-        <p>I'm an engineering manager at <span class="b">Sysco Labs</span>, where I oversee the search platform behind <span class="b">Sysco Shop</span>, Sysco Corporation's primary e-commerce ordering platform generating over a billion dollars in annual revenue.</p>
-        <p>I lead one team of seven engineers directly and act as senior EM across <span class="b">three search teams (~14 engineers)</span>, spanning ingestion pipelines, search APIs, and platform integrations. The domain runs on Kafka, Spring and Spark ETLs, Elasticsearch, and Google Retail Search. I carry the pager-level accountability that comes with search-critical paths, working daily with product and platform teams across US time zones.</p>
+        <p>I'm a senior technical lead at <span class="b">Sysco Labs</span>. Title aside, the day job is engineering management: I look after search for <span class="b">Sysco Shop</span>, Sysco Corporation's primary e-commerce ordering platform, generating over a billion dollars in annual revenue.</p>
+        <p>I manage the core search team of <span class="b">seven engineers</span> directly, and supervise two sister search teams, each with their own engineering manager, keeping a group of around fourteen engineers moving in the same direction. The domain runs on Kafka, Spring and Spark ETLs, Elasticsearch, and Google Retail Search. I carry the pager-level accountability that comes with search-critical paths, working daily with product and platform teams across US time zones.</p>
         <p>Seven-plus years ago I joined as a software engineer. The path since (senior engineer, associate lead, lead, senior lead) taught me that the hardest systems to scale are teams, not clusters. Outside work I <a href="https://medium.com/@munsifmusthafa03" target="_blank" rel="noopener">write on Medium</a>, take photographs, and play a decent game of badminton.</p>
       </div>
       <div class="now"><span class="b">Currently exploring:</span> what LLMs and modern retrieval mean for the next generation of e-commerce search, and how an established platform makes that shift without breaking what already works.</div>
@@ -246,7 +264,7 @@
       <div class="lead-grid">
         <div class="lead-item">
           <h3><span class="dot"></span>Growing engineers &amp; leads</h3>
-          <p>Fourteen engineers including two team leads I've helped step into leadership. Structured 1:1s, honest feedback, and career paths that survive re-orgs.</p>
+          <p>A direct team of seven, plus a supervisory hand across the wider search group. Structured 1:1s, honest feedback, and career paths that survive re-orgs.</p>
         </div>
         <div class="lead-item">
           <h3><span class="dot"></span>Delivery health</h3>
@@ -254,7 +272,7 @@
         </div>
         <div class="lead-item">
           <h3><span class="dot"></span>Cross-functional alignment</h3>
-          <p>Translating business priorities into technical roadmaps across two continents and a 9.5-hour time difference, with product, platform, and ops.</p>
+          <p>Translating business priorities into technical roadmaps across two continents and a ten-plus hour time difference, with product, platform, and ops.</p>
         </div>
         <div class="lead-item">
           <h3><span class="dot"></span>Production reliability</h3>
@@ -270,7 +288,7 @@
           <div class="when">2025 - Present</div>
           <div>
             <h3>Senior Technical Lead · <span class="co">Sysco Labs</span></h3>
-            <p>Senior engineering manager across three search teams: ~14 engineers and two team leads. Own the end-to-end search domain, from ingestion pipelines and search APIs to Elasticsearch and Google Retail Search integrations and platform stability. Partner with directors and US-based teams to turn business priorities into roadmaps.</p>
+            <p>Engineering manager for the core search team, with supervisory oversight of two sister teams and their EMs. Responsible for the day-to-day health of the search domain, from ingestion pipelines and search APIs to Elasticsearch and Google Retail Search integrations. Partner with directors and US-based teams to turn business priorities into roadmaps.</p>
             <ul class="tags"><li>Engineering Management</li><li>Kafka</li><li>Elasticsearch</li><li>Google Retail Search</li><li>Spark</li></ul>
           </div>
         </div>
