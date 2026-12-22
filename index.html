@@ -33,7 +33,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Archivo,"
 h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset{margin:0;padding:0}
 ul,ol{list-style:none}fieldset{border:0}
 h1,h2{font-stretch:112%;font-weight:700;line-height:1.05;letter-spacing:-.022em;text-wrap:balance}
-h1{font-size:clamp(38px,6.5vw,88px);line-height:.99;letter-spacing:-.03em}
+h1{font-size:clamp(38px,5.2vw,70px);line-height:1.08;letter-spacing:-.03em}
+@media(min-width:941px){h1 span{display:block}}
 h2{font-size:clamp(29px,3.4vw,44px)}
 h3{font-size:21px;line-height:1.25;font-weight:700;font-stretch:106%}
 p{text-wrap:pretty;max-width:62ch}
@@ -53,10 +54,14 @@ a:hover{text-decoration-thickness:3px}
 header nav{display:flex;flex-wrap:wrap;gap:0 24px}
 header nav a{padding:10px 0;font-size:16px;text-decoration:none}header nav a:hover{text-decoration:underline;text-decoration-thickness:3px}
 .open{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:center}
-.hero .open{margin-top:clamp(28px,4vw,56px);align-items:start}
+.hero .open{margin-top:clamp(28px,4vw,60px)}
 .say p{font-size:clamp(18px,1.6vw,21px)}.say p+p{margin-top:16px}
-.facts div{display:grid;grid-template-columns:128px minmax(0,1fr);gap:16px;padding:16px 0;border-top:2px solid var(--plum)}
-.facts dt{font-size:16px;line-height:1.6}.facts dd{font-size:20px;line-height:1.3;font-weight:700}
+/* One object, pulled apart into four layers */
+.apart div{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:92px;padding-left:186px}
+.apart svg{position:absolute;z-index:1;left:0;top:50%;width:158px;transform:translateY(-50%)}
+.apart div::before{content:"";position:absolute;left:78px;top:0;bottom:0;border-left:2px dashed var(--plum)}.apart div:first-child::before{top:50%}.apart div:last-child::before{bottom:50%}
+.apart div::after{content:"";position:absolute;left:150px;width:26px;top:50%;margin-top:-1px;border-top:2px solid var(--plum)}
+.apart dt{font-size:16px;line-height:1.4}.apart dd{font-size:20px;line-height:1.25;font-weight:700;text-wrap:balance}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font-weight:700;text-decoration:none;border:2px solid var(--plum);border-radius:4px;color:var(--plum)}
 .btn.solid{background:var(--plum);color:#fff}
@@ -175,7 +180,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:0 22px}footer nav a{padding:10px 0;ma
   .stage{height:310px}.foot{flex-direction:column;min-height:206px}.foot p{font-size:17px;min-height:6.2em}
   .cam{gap:10px;padding:8px 12px}.cam output{width:70px;font-size:15px}.keys{font-size:14px}
   .g-fit{gap:7px;padding:16px 8px 20px}.g-fit button{font-size:15px;gap:8px;padding-top:10px}
-  .facts div{grid-template-columns:96px minmax(0,1fr)}.facts dd{font-size:18px}
+  .apart{margin-top:4px}.apart div{padding:8px 0 8px 120px}.apart svg{width:106px}.apart div::before{left:52px}.apart div::after{display:none}.apart dd{font-size:18px}
   header nav{width:100%;flex-wrap:nowrap;justify-content:space-between;gap:0 8px}header nav a{font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
@@ -214,18 +219,18 @@ footer nav{display:flex;flex-wrap:wrap;gap:0 22px}footer nav a{padding:10px 0;ma
 </div></header>
 <main id="main">
 <div class="hero band"><div class="in">
-  <h1>I lead engineering teams, and I learn by taking things apart</h1>
+  <h1><span>I lead engineering teams,</span> <span>and I learn by taking things apart</span></h1>
   <div class="open">
     <div class="say">
       <p>I'm Munsif, a Senior Technical Lead at Sysco Labs in Colombo. I manage the team responsible for core search on Sysco Shop.</p>
       <p>I review designs, coach engineers and plan what we build next. When something breaks in production, my team and I own the fix.</p>
       <div class="acts"><a class="btn solid" href="#impact">View my work</a><a class="btn" href="#contact">Contact</a><a class="btn" href="https://www.linkedin.com/in/munsif-musthafa/">LinkedIn</a></div>
     </div>
-    <dl class="facts">
-      <div><dt>Leadership</dt><dd>Hired more than 15 people in four years and helped two engineers grow into lead roles</dd></div>
-      <div><dt>Today</dt><dd>Retail search and AI tools for engineers</dd></div>
-      <div><dt>Before</dt><dd>Performance engineering, then ordering and checkout</dd></div>
-      <div><dt>After hours</dt><dd>Photographs, badminton, and small apps for people I know</dd></div>
+    <dl class="apart">
+      <div><dt><svg viewBox="0 0 220 140" aria-hidden="true"><path d="M10 62 110 100V116L10 78z" fill="#b3210f"/><path d="M110 100 210 62V78L110 116z" fill="#8f170a"/><path d="M110 24 210 62 110 100 10 62z" fill="#e2412c"/><defs><g id="fig"><circle cy="-22" r="6.5"/><path d="M-9 0V-6a9 9 0 0 1 18 0V0z"/></g></defs><g fill="#fff"><use href="#fig" x="60" y="54"/><use href="#fig" x="85" y="42"/><use href="#fig" x="110" y="34"/><use href="#fig" x="135" y="42"/><use href="#fig" x="160" y="54"/></g><path d="M79 78h28v9H79zM113 78h28v9h-28z" fill="#1f1319"/><g fill="#ffc31f"><use href="#fig" transform="translate(93 78) scale(1.2)"/><use href="#fig" transform="translate(127 78) scale(1.2)"/></g></svg>Leadership</dt><dd>Hired more than 15 people in four years and helped two engineers grow into lead roles</dd></div>
+      <div><dt><svg viewBox="0 0 220 140" aria-hidden="true"><path d="M10 62 110 100V116L10 78z" fill="#26356e"/><path d="M110 100 210 62V78L110 116z" fill="#1a2550"/><path d="M110 24 210 62 110 100 10 62z" fill="#4a62b8"/><g stroke="#1f1319" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="42" y="16" width="104" height="30" rx="15" fill="#fff"/><path d="M65 35l5 5M80 31h46"/><circle cx="60" cy="30" r="6" fill="none"/><rect x="104" y="38" width="64" height="38" rx="6" fill="#ffc31f"/><path d="M122 50l-8 7 8 7M150 50l8 7-8 7M140 47l-8 20" fill="none"/></g></svg>Today</dt><dd>Retail search and AI tools for engineers</dd></div>
+      <div><dt><svg viewBox="0 0 220 140" aria-hidden="true"><path d="M10 62 110 100V116L10 78z" fill="#5fb3cc"/><path d="M110 100 210 62V78L110 116z" fill="#3f93ae"/><path d="M110 24 210 62 110 100 10 62z" fill="#a9e1f0"/><g fill="#fff" stroke="#1f1319" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M42 62a30 30 0 0 1 60 0z"/><path d="M50 56h4M56 43l3 3M72 37v4"/><path d="M114 26h10l9 32h30l7-22h-42"/></g><path d="M72 60l14-16" stroke="#d8301b" stroke-width="5" stroke-linecap="round"/><g fill="#1f1319"><circle cx="72" cy="60" r="5"/><circle cx="138" cy="68" r="5.5"/><circle cx="158" cy="68" r="5.5"/></g></svg>Before</dt><dd>Performance engineering, then ordering and checkout</dd></div>
+      <div><dt><svg viewBox="0 0 220 140" aria-hidden="true"><path d="M10 62 110 100V116L10 78z" fill="#e0d2c2"/><path d="M110 100 210 62V78L110 116z" fill="#c4b2a0"/><path d="M110 24 210 62 110 100 10 62z" fill="#fffaf0"/><path d="M58 24h16l5 8H53z" fill="#1f1319"/><rect x="40" y="30" width="62" height="38" rx="6" fill="#1f1319"/><circle cx="71" cy="49" r="13" fill="#8fd6ea" stroke="#fff" stroke-width="4"/><path d="M90 38h6" stroke="#ffc31f" stroke-width="4"/><g stroke="#1f1319" stroke-width="3" stroke-linejoin="round"><path d="M114 20h28l-8 32h-12z" fill="#fff"/><path d="M121 20l4 32M128 20v32M135 20l-4 32M116 32h24" stroke-width="1.8"/><path d="M121 52h14v4a7 7 0 0 1-14 0z" fill="#d8301b"/><rect x="152" y="32" width="22" height="38" rx="4" fill="#26356e"/></g><path d="M157 40h5v5h-5zM164 40h5v5h-5zM157 48h5v5h-5z" fill="#ffc31f"/></svg>After hours</dt><dd>Photographs, badminton, and small apps for people I know</dd></div>
     </dl>
   </div>
 </div></div>
