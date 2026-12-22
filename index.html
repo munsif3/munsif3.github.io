@@ -25,7 +25,8 @@
 @font-face{font-family:Archivo;src:url(assets/fonts/archivo-latin.woff2) format("woff2");font-weight:400 800;font-stretch:62% 125%;font-display:swap}
 :root{color-scheme:light dark;
   --sun:#ffc31f;--sun-deep:#e79a00;--plum:#1f1319;--red:#c9210f;
-  --bg:light-dark(#fff,#1c1418);--ink:light-dark(#1f1319,#f7efe9);--soft:light-dark(#5d4d55,#c3b3b8);--line:light-dark(#ddd3d6,#46373e);--link:light-dark(#c9210f,#ff9a7d)}
+  --bg:#fff;--ink:#1f1319;--soft:#5d4d55;--line:#ddd3d6;--link:#c9210f;--strip:#1f1319;--quiet:#f8f4ee}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1418;--ink:#f7efe9;--soft:#c3b3b8;--line:#46373e;--link:#ff9a7d;--strip:#3d2231;--quiet:#2b1c24}}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:20px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
@@ -119,7 +120,7 @@ button.btn{font:inherit;font-weight:700;background:none;cursor:pointer}button.bt
 .path b{font-size:18px}.path span{color:var(--soft);display:block}
 
 /* Work: a strip of film */
-.strip{background:light-dark(#1f1319,#3d2231);color:#f7efe9;--soft:#cdbdc2;--ink:#f7efe9}
+.strip{background:var(--strip);color:#f7efe9;--soft:#cdbdc2;--ink:#f7efe9}
 .holes{height:22px;margin-block:26px;background:repeating-linear-gradient(90deg,#f7efe9 0 20px,transparent 20px 44px);margin-inline:calc(-1*max(5vw,18px));opacity:.92}
 .frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,36px)}
 .frames svg{display:block;width:100%;height:auto}
@@ -186,7 +187,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:0 22px}footer nav a{padding:10px 0;ma
 .notes details p,.talks p{margin-top:10px}
 .talks h3+ p+h3{margin-top:28px}
 #projects,#about{border-top:1px solid var(--line)}
-#writing{background:light-dark(#f8f4ee,#2b1c24)}
+#writing{background:var(--quiet)}
 .say .btn{padding-inline:15px}
 @media(max-width:480px){.say .acts{gap:8px}.say .btn{font-size:16px;padding-inline:10px}}
 </style>
