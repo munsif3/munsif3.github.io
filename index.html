@@ -224,7 +224,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:0 22px}footer nav a{padding:10px 0;ma
     <dl class="facts">
       <div><dt>Leadership</dt><dd>Hired more than 15 people in four years and helped two engineers grow into lead roles</dd></div>
       <div><dt>Today</dt><dd>Retail search and AI tools for engineers</dd></div>
-      <div><dt>Before</dt><dd>Performance engineering, checkout and card payments</dd></div>
+      <div><dt>Before</dt><dd>Performance engineering, then ordering and checkout</dd></div>
       <div><dt>After hours</dt><dd>Photographs, badminton, and small apps for people I know</dd></div>
     </dl>
   </div>
@@ -236,7 +236,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:0 22px}footer nav a{padding:10px 0;ma
   <ul class="lead">
     <li><h3>Delegating a new project</h3><p>I gave an Associate Technical Lead a major new project with a clear outcome and another engineer to guide. They owned the design. We reviewed it together over several rounds and agreed on it before implementation. They later earned a promotion to Technical Lead.</p></li>
     <li><h3>Stepping into a wider role</h3><p>I've stepped in as acting Senior Engineering Manager three times. When priorities compete, I make it clear who owns each piece of work and what will have to wait.</p></li>
-    <li><h3>Owning production</h3><p>I started in performance engineering. I still ask two questions about a feature before it ships. How does it behave under load? How will we know if it starts to fail?</p></li>
+    <li><h3>Owning production</h3><p>I started in performance engineering. I still think about non-functional requirements (NFRs), such as load and reliability, as soon as an initiative starts.</p></li>
   </ul>
 </div></section>
 
@@ -282,7 +282,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:0 22px}footer nav a{padding:10px 0;ma
   <div class="notes">
     <div><h3>Changing the engine while the shop stays open</h3><dl><dt>The problem</dt><dd>Sysco Shop handles close to 100 million search and suggestion requests a month. Customers needed to keep ordering as we moved to Google Retail Search.</dd><dt>My part</dt><dd>I led the engineering on Sysco's side and managed the work with the contracting teams, who built much of the integration.</dd><dt>What happened</dt><dd>We checked recall against Elasticsearch and moved traffic in stages in 2025. Nearly all product searches now run on it.</dd></dl><details><summary>How we checked search quality</summary><div>I made sure we checked whether customers could still find the products they expected. We manually ran the same set of search terms through Elasticsearch and Google Retail Search.<p>For those terms, the team judged recall to be comparable. Both engines returned a similar share of the relevant products our testers knew to look for. That check didn’t tell us whether the best results came first across the whole catalogue.</p></div></details></div>
     <div><h3>Finding out whether AI tools really help</h3><dl><dt>The problem</dt><dd>How could I tell whether AI tools were saving engineers time when the work itself kept changing?</dd><dt>My part</dt><dd>I built a workspace that gives AI tools our context, standards and limits, and shared it with the team. Then I compared the same engineers before and after.</dd><dt>What I found</dt><dd>Median time per task fell by about 29%. The time spent on longer tasks barely changed. That comparison alone can’t tell us how much AI helped.</dd></dl><details><summary>What I changed afterwards</summary><div>Task mix and monthly results varied, so I focused on making the work more repeatable. I committed an <code>AGENTS.md</code> file to each of our shared repositories and got the same instructions working with GitHub Copilot and Claude.<p>For recurring tasks, I encouraged the team to write scripts that produce the same output for the same input. That way, the next engineer can run a script without having to recreate a prompt.</p></div></details></div>
-    <div><h3>When a slow service makes everyone wait</h3><dl><dt>The problem</dt><dd>A slow dependency can drag healthy services down with it.</dd><dt>My part</dt><dd>I was one of three engineers who brought in circuit breakers. A senior engineer led the design and experiments, a colleague built the JavaScript side, and I built the Java side.</dd><dt>What I learned</dt><dd>A quick failure can free up capacity for requests that can still succeed. <a href="https://medium.com/@munsifmusthafa03/circuit-breakers-the-what-and-the-why-6749bda0be98">I wrote about why</a>, using a queue at a gas station.</dd></dl><details><summary>What happens during recovery?</summary><div>Imagine a shop whose recommendations stop responding. You can still show the product page without them. A payment timeout is different. The charge may already have gone through.<p>Before letting requests through again, I’d try a small number and watch how the service responds. For a payment, I’d show a pending state and check the original charge before offering a retry.</p></div></details></div>
+    <div><h3>When a slow service makes everyone wait</h3><dl><dt>The problem</dt><dd>A slow dependency can drag healthy services down with it.</dd><dt>My part</dt><dd>I was one of three engineers who brought in circuit breakers. A senior engineer led the design and experiments, a colleague built the JavaScript side, and I built the Java side.</dd><dt>What I learned</dt><dd>A quick failure can free up capacity for requests that can still succeed. <a href="https://medium.com/@munsifmusthafa03/circuit-breakers-the-what-and-the-why-6749bda0be98">I wrote about why</a>, using a queue at a gas station.</dd></dl><details><summary>What happens during recovery?</summary><div>Imagine a shop whose recommendations stop responding. You can still show the product page without them. An order that times out is different. It may already have gone through.<p>Before letting requests through again, I’d try a small number and watch how the service responds. For an order, I’d show it as pending and check whether it was placed before offering a retry.</p></div></details></div>
   </div>
   </div>
 </div></section>
@@ -291,7 +291,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:0 22px}footer nav a{padding:10px 0;ma
   <div class="two">
     <h2>From performance engineering to leading a team</h2>
     <div>
-      <p>I started by testing how systems behave under load. I moved into checkout and card payments, took on people management in ordering, then moved into search in 2023.</p>
+      <p>I started by testing how systems behave under load. I moved into ordering and checkout, took on people management there, then moved into search in 2023.</p>
       <p>Today I review designs and code across systems that use Kafka, Spring, Spark, Elasticsearch and Google Retail Search. I also build tools to help engineers work with AI.</p>
     </div>
   </div>
@@ -300,7 +300,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:0 22px}footer nav a{padding:10px 0;ma
     <li style="--from:6;--for:2;--c:var(--sun)"><i></i><div><b>Senior Technical Lead</b><span>2025 to now. Engineering manager of the core search team: people, planning, design reviews and production.</span></div></li>
     <li style="--from:4;--for:2;--c:#d8301b"><i></i><div><b>Technical Lead</b><span>2023 to 2025. Moved into search, a new field for me, and led a team as its engineering manager: delivery, hiring, growth and technical direction. Received the Sysco Maverick Award for growth mindset in 2023.</span></div></li>
     <li style="--from:3;--for:1;--c:#1c86b8"><i></i><div><b>Associate Technical Lead</b><span>2022 to 2023. First step into managing people, still in ordering and its integrations.</span></div></li>
-    <li style="--from:0;--for:3;--c:#4a63c4"><i></i><div><b>Software Engineer, then Senior</b><span>2019 to 2022. Performance engineering first, then ordering: checkout, card payments and promo codes.</span></div></li>
+    <li style="--from:0;--for:3;--c:#4a63c4"><i></i><div><b>Software Engineer, then Senior</b><span>2019 to 2022. Performance engineering first, then ordering: checkout and promo codes.</span></div></li>
   </ol>
 </div></section>
 
